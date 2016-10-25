@@ -1,9 +1,6 @@
-# Welkom bij de fcc waarmee je je eigen voetbalsite maakt
+# Welkom bij de fcc mijnclub internetapplicatie
 
-Hier
-sdfsdf
-sdf
-sdf
+
 
 
 
